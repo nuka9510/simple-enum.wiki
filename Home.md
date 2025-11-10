@@ -74,7 +74,7 @@ simpleEnum.Enum;
 
 ## Classes
 
-* [Enum\<T>](https://github.com/nuka9510/simple-enum/wiki/Classes#enumt)
+* **[Enum\<T>](https://github.com/nuka9510/simple-enum/wiki/Classes#enumt)**
   * [Constructor](https://github.com/nuka9510/simple-enum/wiki/Classes#constructor)
   * [Instance properties](https://github.com/nuka9510/simple-enum/wiki/Classes#instance-properties)
   * [Static methods](https://github.com/nuka9510/simple-enum/wiki/Classes#static-methods)
