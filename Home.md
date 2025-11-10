@@ -72,7 +72,7 @@ simpleEnum.Enum;
 
 ---
 
-## Classes
+## [Classes](https://github.com/nuka9510/simple-enum/wiki/Classes)
 
 * **[Enum\<T>](https://github.com/nuka9510/simple-enum/wiki/Classes#enumt)**
   * [Constructor](https://github.com/nuka9510/simple-enum/wiki/Classes#constructor)
